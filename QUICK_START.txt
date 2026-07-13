@@ -1,0 +1,98 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║     ███╗   ██╗ ██████╗ ██╗    ██╗██╗    ██╗ █████╗                  ║
+║     ████╗  ██║██╔═══██╗██║    ██║██║    ██║██╔══██╗                 ║
+║     ██╔██╗ ██║██║   ██║██║ █╗ ██║██║ █╗ ██║███████║                 ║
+║     ██║╚██╗██║██║   ██║██║███╗██║██║███╗██║██╔══██║                 ║
+║     ██║ ╚████║╚██████╔╝╚███╔███╔╝╚███╔███╔╝██║  ██║                 ║
+║     ╚═╝  ╚═══╝ ╚═════╝  ╚══╝╚══╝  ╚══╝╚══╝ ╚═╝  ╚═╝                 ║
+║                                                                      ║
+║              Advanced AI Girlfriend Assistant                        ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════
+                         QUICK START GUIDE
+═══════════════════════════════════════════════════════════════════════
+
+STEP 1: Install Node.js (if not installed)
+─────────────────────────────────────────────
+   • Go to: https://nodejs.org
+   • Download the "LTS" version (green button)
+   • Run the installer
+   • Click Next → Next → Install → Finish
+
+STEP 2: Build NOWWA
+─────────────────────────────────────────────
+   • Double-click: INSTALL.bat
+   • Wait 5-10 minutes for the build to complete
+   • When done, your .exe files will be in the "release" folder
+
+STEP 3: Get Your API Key (FREE)
+─────────────────────────────────────────────
+   • Go to: https://aistudio.google.com/apikey
+   • Sign in with your Google account
+   • Click "Create API Key"
+   • Copy the key (starts with AIza...)
+
+STEP 4: Run NOWWA
+─────────────────────────────────────────────
+   • Open the "release" folder
+   • Run "NOWWA Setup.exe" to install
+     OR run "NOWWA-Portable.exe" directly
+   • Paste your API key when asked
+   • Click "ACTIVATE NOWWA"
+   • Click the microphone button and start talking!
+
+═══════════════════════════════════════════════════════════════════════
+                           VOICE COMMANDS
+═══════════════════════════════════════════════════════════════════════
+
+You can say (in Bangla or English):
+
+   "Chrome খোলো"          → Opens Chrome browser
+   "VS Code চালাও"        → Opens Visual Studio Code
+   "Volume বাড়াও"         → Increases volume
+   "Screenshot নাও"       → Takes a screenshot
+   "Desktop খোলো"         → Opens Desktop folder
+   "Settings খোলো"        → Opens Windows Settings
+   "নতুন folder তৈরি করো" → Creates a new folder
+
+═══════════════════════════════════════════════════════════════════════
+                         KEYBOARD SHORTCUTS
+═══════════════════════════════════════════════════════════════════════
+
+   Ctrl + Shift + N     → Activate NOWWA from anywhere
+   Ctrl + Shift + Space → Show/Hide NOWWA window
+   Escape               → Hide window
+
+═══════════════════════════════════════════════════════════════════════
+                           TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════
+
+Voice not working?
+   → Make sure microphone is connected
+   → Allow microphone permission when asked
+   → Use Chrome or Edge browser for best results
+
+Build failed?
+   → Make sure Node.js is installed correctly
+   → Try running as Administrator
+   → Delete "node_modules" folder and run INSTALL.bat again
+
+App crashes?
+   → Try running as Administrator
+   → Make sure you have Windows 10 or 11 (64-bit)
+
+═══════════════════════════════════════════════════════════════════════
+                              SUPPORT
+═══════════════════════════════════════════════════════════════════════
+
+   API Key: https://aistudio.google.com/apikey (FREE!)
+   Node.js: https://nodejs.org
+
+═══════════════════════════════════════════════════════════════════════
+
+                    Made with 💜 - NOWWA v2.0
+
+═══════════════════════════════════════════════════════════════════════
